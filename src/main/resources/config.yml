@@ -1,0 +1,26 @@
+weapon:
+  name: "§4§lDeath Scythe"
+
+passive:
+  hits-required: 15
+  blindness-seconds: 3
+
+abilities:
+  soul-reaper:
+    cooldown-seconds: 40
+    damage: 6
+    effect-seconds: 3
+    range: 25
+    pull-strength: 1.6
+  death-domain:
+    cooldown-seconds: 1200
+    duration-seconds: 300
+    opponent-range: 8
+    slowness-level: 1
+
+domain:
+  world-name: "deathscythe_void"
+  platform-radius: 15
+  platform-y: 100
+  platform-material: OBSIDIAN
+  barrier-height: 8

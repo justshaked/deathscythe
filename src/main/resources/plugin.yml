@@ -1,0 +1,14 @@
+name: DeathScythe
+version: 1.1
+main: me.rift.deathscythe.DeathScythePlugin
+api-version: '1.21'
+author: Rift
+description: Death Scythe Legendary
+commands:
+  riftsmp:
+    description: RiftSMP admin command
+    usage: /riftsmp give deathscythe <player>
+permissions:
+  deathscythe.give:
+    description: Allows giving the Death Scythe
+    default: op
